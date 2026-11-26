@@ -41,7 +41,17 @@ flowchart TB
 
 ## Screenshots
 
+**Home**
+
 ![Home](docs/screenshots/home.png)
+
+**Home, dark theme**
+
+![Home, dark theme](docs/screenshots/home-dark.png)
+
+**Launch screen**
+
+![Launch screen](docs/screenshots/launch.png)
 
 ## Planned, not yet built
 
